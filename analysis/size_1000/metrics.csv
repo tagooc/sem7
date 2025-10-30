@@ -1,0 +1,5 @@
+Algorithm,HitRate,MissRate,AvgAccessTime,OperationsPerSecond,MemoryEfficiency,EvictionEfficiency,TotalEvictions,UsefulEvictions,TheoreticalMemory,ActualMemory,OverheadMemory,StabilityScore,CoefficientOfVariation,WarmupTime,CostPerOperation,OverallEfficiency,CostEffectiveness,MemoryFragmentation,WarmupStabilizationTime
+LRU_Iterative,33.62,66.38,394.087,2.53751e+06,100,100,6638,6638,24000,24000,8064,0.231403,109.404,10,0.394087,0.549906,1.39539,0,1
+LRU_Recursive,78.66,21.34,1482.68,674452,100,100,2134,2134,24000,24000,8064,0.0977687,68.917,10,1.48268,0.635575,0.428665,0,1
+LFU_Iterative,38.93,61.07,1095.51,912814,100,100,6107,6107,32000,32000,8096,0.192204,47.4007,10,1.09551,0.499075,0.455563,0,1
+LFU_Recursive,38.93,61.07,1157.93,863613,100,100,6107,6107,32000,32000,8096,0.208257,41.3823,10,1.15793,0.494951,0.427446,0,1
