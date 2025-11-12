@@ -22,10 +22,10 @@ def create_comparative_bar_charts(metrics_path, output_path):
     
     # Цвета для разных алгоритмов
     colors = {
-        'LRU_Iterative': '#1f77b4',
-        'LRU_Recursive': '#aec7e8', 
-        'LFU_Iterative': '#ff7f0e',
-        'LFU_Recursive': '#ffbb78'
+        'LRU_Iterative': "#00ffc8",
+        'LRU_Recursive': "#f09800", 
+        'LFU_Iterative': "#005a0b",
+        'LFU_Recursive': "#8a0a61"
     }
     
     for metric in metrics_to_plot:

@@ -3,11 +3,14 @@
 
 #include "cache_types.h"
 
-// Узел для LFU с частотой использования
+
+
 struct LFUNode : CacheNode {
     int frequency;
     LFUNode(int k, int v) : CacheNode(k, v), frequency(1) {}
 };
+
+
 
 struct LFUIterative {
     int capacity;

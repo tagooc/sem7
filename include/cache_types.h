@@ -4,7 +4,7 @@
 #include <unordered_map>
 #include <list>
 
-// Базовый узел кэша
+
 struct CacheNode {
     int key;
     int value;
